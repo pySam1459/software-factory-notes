@@ -8,6 +8,7 @@ Off-topic or time-bound notes have been moved to [archive/](../archive/README.md
 
 ## Index
 
+- [OpenClaw's CI cut, turned into a 46-technique agent playbook (@yonasbe)](2026-11-24-yonasbe-openclaw-ci-playbook.md): @yonasbe (StarSling) turns @vincent_koc's OpenClaw CI write-up and 50 public PRs into a 46-technique agent playbook; the 95.5% figure is estimated sponsored compute value, not invoices, and runner-hours fell 86.5%.
 - [Programmatic tool calling is a layer on MCP, not a replacement](2026-11-20-programmatic-tool-calling.md): Cloudflare Code Mode and Anthropic's programmatic tool calling still sit on MCP servers; the token cuts are self-reported, and classic tool calls remain better for short, sequential work.
 - [What a software factory actually is (@mardehaym)](2026-11-16-mardehaym-software-factory-10-parts.md): Ten parts under the rule "if code can check it, code does it"; intake is the bottleneck, and the vendor-independence test sits awkwardly against an all-in GHCP stack.
 - [A prompt to get CI under two minutes (@pontusab)](2026-11-15-pontusab-ci-under-2-minutes.md): A reusable agent prompt (p50 under 2 min, full suite in the merge queue) after a self-reported frontend CI win; the checklist matches the earlier Boardy playbook, and he did not publish a cold-cache number.
