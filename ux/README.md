@@ -4,6 +4,8 @@ Agent UI component references for designing agent frontends (for example the Typ
 
 ## Notes
 
+- [Agent ops dashboard (@howznguyen)](2026-11-29-howznguyen-agent-ops-dashboard.md): Knowns UI demo of a run board (agent tree, context treemap, budget, step log, needs-you pipeline, inbox and traces); all data is mock, the install path is a Pro shadcn-style registry, and the docs warn at 80% without proving a hard budget stop.
+- [Talmo architecture studio planner dashboard (@_code_and_chill)](2026-11-29-_code_and_chill-architecture-studio-planner.md): paid React template (store pitch $97.50, vendor pitch, mock sample data) with a timeline row per person, dependency lines and cascading reschedule, toast plus Undo, a capacity sidebar and a dark KPI card.
 - [Needs-you decision inbox (@kevinkern)](2026-11-08-kevinkern-needs-you-inbox.md): cross-project questions with reviewed options, consequences and a sending Undo window; hide trace noise, retain evidence, and keep merge/deploy approval separate.
 - [Fixora dashboard (@nizamdesign)](2026-11-03-nizamdesign-fixora-dashboard.md): ops home with needs-attention count, backlog-gap chart, health heatmap, and an AI insight card (evidence, risk, cost of acting vs not, one primary action); dark and light share tokens.
 - [Limit-change replay (@iliasconfidency)](2026-11-02-iliasconfidency-limit-change-replay.md): before widening an approval limit, replay the last 90 days with Would clear / Still asks, then wait for the owner to confirm.

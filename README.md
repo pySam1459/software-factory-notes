@@ -150,6 +150,8 @@ Raw sources: [transcripts](poteto-advice/raw/transcripts/README.md), [X posts](p
 
 ### ux
 
+- [Agent ops dashboard (@howznguyen)](ux/2026-11-29-howznguyen-agent-ops-dashboard.md)
+- [Talmo architecture studio planner dashboard (@_code_and_chill)](ux/2026-11-29-_code_and_chill-architecture-studio-planner.md)
 - [Needs-you decision inbox (@kevinkern)](ux/2026-11-08-kevinkern-needs-you-inbox.md)
 - [@nizamdesign: Fixora maintenance ops dashboard (dark and light)](ux/2026-11-03-nizamdesign-fixora-dashboard.md)
 - [@jubayer6910: Auton agent approvals flow](ux/2026-11-02-jubayer6910-auton-approvals.md)

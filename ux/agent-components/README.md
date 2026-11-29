@@ -356,3 +356,36 @@ Cross-project decision inbox with priority filters, context, consequences, per-o
 ![Filtered empty state and pending answer queue](2026-11-08-kevinkern-needs-you-18.jpg)
 
 ![Quoted screenshot with reviewed options](2026-11-08-kevinkern-needs-you-quoted.jpg)
+
+## @_code_and_chill (studio planner dashboard)
+
+- Handle: [@_code_and_chill](https://x.com/_code_and_chill)
+- Post: https://x.com/_code_and_chill/status/2126836918109495350
+- Text: "Architecture studio planner dashboard"
+- Note: [../2026-11-29-_code_and_chill-architecture-studio-planner.md](../2026-11-29-_code_and_chill-architecture-studio-planner.md)
+- Media: four ffmpeg stills from the 14 s product demo (scaled to max 1600 px wide). Timestamps 0.5 s (Studio), 4.5 s (Planner, after a fade at 4.0 s), 6.5 s (mid-drag) and 11.5 s (Reports, light). Mock sample data; people's names in the stills are not repeated here.
+
+Paid React template (Talmo) sold from the author's store. A vendor pitch. Studio home with KPI cards, a timeline of sessions and a Next up card with a +15 min action; Planner with a week strip, a capacity sidebar (booked hours and who has room) and a toast plus Undo; mid-drag showing a dependency line and a follower moving; Reports in light mode with a dark KPI card and charts.
+
+![Studio](2026-11-29-_code_and_chill-talmo-studio.jpg)
+
+![Planner before the drag](2026-11-29-_code_and_chill-talmo-planner.jpg)
+
+![Mid-drag with a dependency line](2026-11-29-_code_and_chill-talmo-mid-drag.jpg)
+
+![Reports, light mode](2026-11-29-_code_and_chill-talmo-reports.jpg)
+
+## @howznguyen (agent ops dashboard)
+
+- Handle: [@howznguyen](https://x.com/howznguyen)
+- Post: https://x.com/howznguyen/status/2127054065603674129
+- Note: [../2026-11-29-howznguyen-agent-ops-dashboard.md](../2026-11-29-howznguyen-agent-ops-dashboard.md)
+- Media: four ffmpeg stills from the 40.4 s demo, scaled to 1080 px wide (under the 1600 px cap). The pipeline still was nudged from 20.5 s to 16.0 s so the SQL and the Slide to deploy control are both visible. Vendor kit (Knowns UI, Pro registry). All on-screen data is mock. Content from a video-model analysis checked against stills. Mock people's names are omitted.
+
+![Agent tree with time and cost, plus the context-window treemap](2026-11-29-howznguyen-knowns-agent-tree.jpg)
+
+![Token and budget panel, thinking step log, and a failed handoff](2026-11-29-howznguyen-knowns-step-log.jpg)
+
+![Pipeline that needs you, SQL permission card, and Slide to deploy](2026-11-29-howznguyen-knowns-pipeline-deploy.jpg)
+
+![Failure-plan tail, tool-call trace, and the handoff pipeline](2026-11-29-howznguyen-knowns-trace-handoff.jpg)
