@@ -8,6 +8,7 @@ Off-topic or time-bound notes have been moved to [archive/](../archive/README.md
 
 ## Index
 
+- [The bitter lesson for agent memory (@arjunkmrm)](2026-12-02-arjunkmrm-bitter-lesson-agent-memory.md): @arjunkmrm (Hatchery / Tardigrade) on SQL and FTS5 search over raw event logs beating specialised memory stores; the tweet's "SOTA on all" claim is stronger than the essay (second on LongMemEval V2), the scores are self-reported, the setup repo was not publicly fetchable, and the L0/L1/L2 design is unmeasured.
 - [Headless e2e tests with digital twins (@peter_albert_)](2026-12-01-peter_albert_-headless-e2e-digital-twins.md): @peter_albert_ on hermetic, stateful service fakes plus headless user-action routes as the way they stopped reading code; "hundreds of PRs per day per engineer" and "build this in a day" are self-reported, unit tests are not obviously useless, and the fakes still need a drift check against the real APIs.
 - [OpenClaw's CI cut, turned into a 46-technique agent playbook (@yonasbe)](2026-11-24-yonasbe-openclaw-ci-playbook.md): @yonasbe (StarSling) turns @vincent_koc's OpenClaw CI write-up and 50 public PRs into a 46-technique agent playbook; the 95.5% figure is estimated sponsored compute value, not invoices, and runner-hours fell 86.5%.
 - [Programmatic tool calling is a layer on MCP, not a replacement](2026-11-20-programmatic-tool-calling.md): Cloudflare Code Mode and Anthropic's programmatic tool calling still sit on MCP servers; the token cuts are self-reported, and classic tool calls remain better for short, sequential work.
