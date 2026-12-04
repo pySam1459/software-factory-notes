@@ -41,6 +41,7 @@ Copy [templates/note.md](templates/note.md). Name the file `YYYY-MM-DD-handle-sl
 
 ### poteto-advice
 
+- [Unstructured agent-facing text is a liability (@poteto)](poteto-advice/2026-12-04-poteto-unstructured-text-liability.md)
 - [Your prompts should feel a little delusional (@poteto)](poteto-advice/2026-11-28-poteto-delusional-prompts.md)
 - [You can only prompt what you can imagine: /reframe (@poteto)](poteto-advice/2026-11-24-poteto-reframe-skill.md)
 - [The Rise Of AI Coworkers, Lightcone episode (@poteto)](poteto-advice/2026-11-14-poteto-lightcone-ai-coworkers.md)
