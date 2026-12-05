@@ -134,6 +134,7 @@ Raw sources: [transcripts](poteto-advice/raw/transcripts/README.md), [X posts](p
 
 #### Platform, always-on agents and tools
 
+- [OpenAI's mcpfs mounts MCP servers as a filesystem (@mathieu_brglt)](reading-notes/2026-12-04-mathieu_brglt-openai-mcpfs.md)
 - [The bitter lesson for agent memory (@arjunkmrm)](reading-notes/2026-12-02-arjunkmrm-bitter-lesson-agent-memory.md)
 - [Programmatic tool calling is a layer on MCP, not a replacement](reading-notes/2026-11-20-programmatic-tool-calling.md)
 - [Always-on agents sleep between short runs (@TekonBurns)](reading-notes/2026-11-13-TekonBurns-always-on-agents.md)
