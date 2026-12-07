@@ -73,6 +73,7 @@ Raw sources: [transcripts](poteto-advice/raw/transcripts/README.md), [X posts](p
 - [Hooks and scripts](ai-friendly-environments/hooks-and-scripts.md)
 - [Agent config hygiene](ai-friendly-environments/agent-config-hygiene.md)
 - [Traits (trait-driven development)](ai-friendly-environments/traits.md)
+- [Typestate turns illegal transitions into type errors (@comfortablesoil)](ai-friendly-environments/2026-12-06-comfortablesoil-typestate.md)
 - [/retro skill paper (@mattpocockuk)](ai-friendly-environments/2026-11-03-mattpocockuk-retro-skill-paper.md)
 - [Agent-first CI wishlist (@dodeja)](ai-friendly-environments/2026-11-03-dodeja-agent-first-ci-wishlist.md)
 - Copilot skills: [/correct](ai-friendly-environments/copilot-skills/correct/SKILL.md), [/check-traits](ai-friendly-environments/copilot-skills/check-traits/SKILL.md); [example traits](ai-friendly-environments/examples/traits/README.md); [Python example project](ai-friendly-environments/examples/python/)
@@ -134,6 +135,7 @@ Raw sources: [transcripts](poteto-advice/raw/transcripts/README.md), [X posts](p
 
 #### Platform, always-on agents and tools
 
+- [Microsoft Freehand leaves harness decisions to the model (@Dinosn)](reading-notes/2026-12-06-dinosn-microsoft-freehand.md)
 - [OpenAI's mcpfs mounts MCP servers as a filesystem (@mathieu_brglt)](reading-notes/2026-12-04-mathieu_brglt-openai-mcpfs.md)
 - [The bitter lesson for agent memory (@arjunkmrm)](reading-notes/2026-12-02-arjunkmrm-bitter-lesson-agent-memory.md)
 - [Programmatic tool calling is a layer on MCP, not a replacement](reading-notes/2026-11-20-programmatic-tool-calling.md)
