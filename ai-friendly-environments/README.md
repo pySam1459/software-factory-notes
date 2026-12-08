@@ -14,6 +14,7 @@ Compiled 2026-10-26 by Chief (Sam's Grok Bot).
 
 ## Related notes
 
+- [59 lint rules for an agent-native codebase (@0xRajat)](2026-12-08-0xRajat-agent-native-lint-rules.md): A wishlist of 59 checks for agent-written code, and a loop that turns a repeated review comment into a rule whose error names the fix; the list mixes syntax lint, import-graph checks, types and runtime policy, there is no repo or config, and replies stress that agents disable or work around lint unless the gate and the config are locked.
 - [Typestate turns illegal transitions into type errors (@comfortablesoil)](2026-12-06-comfortablesoil-typestate.md): Typestate (encoding an object's state in its type so illegal transitions fail the type checker) is a real Rust pattern and carries only partly to Python and TypeScript, which will not stop reuse of the old binding; the post's "extremely easy" deslop with ast-grep as a duplicate finder is unmeasured and overstates what ast-grep does.
 - [/retro skill paper (@mattpocockuk)](2026-11-03-mattpocockuk-retro-skill-paper.md): Treude and Baltes (arXiv:2610.34938) on Matt's /retro; 2 of 7 informative transfers eliminated repeated work; map to a human-approved instruction PR loop with a fixed eval set and pruning.
 - [Agent-first CI wishlist (@dodeja)](2026-11-03-dodeja-agent-first-ci-wishlist.md): 54-item CI scorecard grouped for agents (JSON failures, scoped tokens, spend caps, kill switch, repro, flaky ledger); maps what GH Actions and the Copilot coding agent already give the factory versus what to build.

@@ -73,6 +73,7 @@ Raw sources: [transcripts](poteto-advice/raw/transcripts/README.md), [X posts](p
 - [Hooks and scripts](ai-friendly-environments/hooks-and-scripts.md)
 - [Agent config hygiene](ai-friendly-environments/agent-config-hygiene.md)
 - [Traits (trait-driven development)](ai-friendly-environments/traits.md)
+- [59 lint rules for an agent-native codebase (@0xRajat)](ai-friendly-environments/2026-12-08-0xRajat-agent-native-lint-rules.md)
 - [Typestate turns illegal transitions into type errors (@comfortablesoil)](ai-friendly-environments/2026-12-06-comfortablesoil-typestate.md)
 - [/retro skill paper (@mattpocockuk)](ai-friendly-environments/2026-11-03-mattpocockuk-retro-skill-paper.md)
 - [Agent-first CI wishlist (@dodeja)](ai-friendly-environments/2026-11-03-dodeja-agent-first-ci-wishlist.md)
