@@ -118,6 +118,7 @@ Raw sources: [transcripts](poteto-advice/raw/transcripts/README.md), [X posts](p
 
 #### Verification, evals and review
 
+- [A candidate returned an employment offer converted to Lean (@tobi)](reading-notes/2026-12-10-tobi-lean-employment-offer.md)
 - [Headless e2e tests with digital twins (@peter_albert_)](reading-notes/2026-12-01-peter_albert_-headless-e2e-digital-twins.md)
 - [Three levers to cut review time on agent PRs (@BHolmesDev)](reading-notes/2026-11-13-BHolmesDev-three-review-levers.md)
 - [Ray Amjad on Claude Code verifiers](reading-notes/2026-11-01-ray-amjad-claude-code-verifiers.md)
