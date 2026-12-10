@@ -14,6 +14,7 @@ Compiled 2026-10-26 by Chief (Sam's Grok Bot). X data runs up to 26 Oct 2026, 08
 
 ## Index
 
+- [2026-12-07-poteto-software-factory-weasel-word.md](2026-12-07-poteto-software-factory-weasel-word.md): @poteto calls "software factory" a weasel word and lists seven groups of techniques from her AIE talk (codebase shape, static analysis, testing, formal methods, runtime, feedback loop, agent judgement); a self-reply meme says the phrase is just good software engineering, she later admits she forgot statecharts, token-efficiency and "less unit tests" are unmeasured, and a reply plugs Grok Build projects.
 - [2026-12-04-poteto-unstructured-text-liability.md](2026-12-04-poteto-unstructured-text-liability.md): @poteto on unstructured agent-facing text as a liability, plus her follow-up audit-and-ablation prompt; /no-comments is a real pstack skill, the shrink numbers in the thread are self-reported, and the eval is the load-bearing step.
 - [2026-11-28-poteto-delusional-prompts.md](2026-11-28-poteto-delusional-prompts.md): @poteto on prompts that should feel a little delusional (100x faster, delete half the codebase, property tests, prove invariants); the useful part is the checker, not the slogan, and the 100x figure is a target, not a result.
 - [2026-11-24-poteto-reframe-skill.md](2026-11-24-poteto-reframe-skill.md): @poteto launches /reframe, a pstack meta-prompt that teaches expert words for a vague goal and is meant to be used with /sharpen; the skill is real and new, "works great" is unmeasured, and the post's link is the Grok Bot plugin page.
