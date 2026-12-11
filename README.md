@@ -41,6 +41,7 @@ Copy [templates/note.md](templates/note.md). Name the file `YYYY-MM-DD-handle-sl
 
 ### poteto-advice
 
+- [A discussion on software factories: don't automate a bad loop, the cost axis, ship at 85% (@mattyp, @poteto)](poteto-advice/2026-12-11-mattyp-poteto-software-factories-discussion.md)
 - [Software factory is a weasel word; here is the technique list (@poteto)](poteto-advice/2026-12-07-poteto-software-factory-weasel-word.md)
 - [Unstructured agent-facing text is a liability (@poteto)](poteto-advice/2026-12-04-poteto-unstructured-text-liability.md)
 - [Your prompts should feel a little delusional (@poteto)](poteto-advice/2026-11-28-poteto-delusional-prompts.md)
