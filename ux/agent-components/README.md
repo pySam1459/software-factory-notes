@@ -389,3 +389,19 @@ Paid React template (Talmo) sold from the author's store. A vendor pitch. Studio
 ![Pipeline that needs you, SQL permission card, and Slide to deploy](2026-11-29-howznguyen-knowns-pipeline-deploy.jpg)
 
 ![Failure-plan tail, tool-call trace, and the handoff pipeline](2026-11-29-howznguyen-knowns-trace-handoff.jpg)
+
+## @makisuo (Bark shell state grid)
+
+- Handle: [@makisuo](https://x.com/makisuo)
+- Posts: https://x.com/makisuo/status/2132451063848689931 and the follow-up https://x.com/makisuo/status/2132550078225363439
+- Text: "Rebuild the shell of barkbrowser.com with an Rune @EffectTS_ UI adapter and it's FAST. Can test every app state in less than 2 sec"
+- Note: [../2026-12-14-makisuo-bark-effect-ui-state-grid.md](../2026-12-14-makisuo-bark-effect-ui-state-grid.md)
+- Media: three ffmpeg stills, 1280 px wide, from the 8.2 s clip at 1.4 s and 4.5 s and from the 1.8 s follow-up clip at 1.6 s. Content from a video-model analysis checked against the stills. Mock content (example.org, "Document 0..n" tabs). No pass or fail criteria are visible, and the timings are self-reported.
+
+The Bark browser shell drawn as a grid of named UI states, light and dark, with a timer and a counter; one zoomed state, the Settings Privacy sheet; and the follow-up grid labelled "Bark / Effect UI Play" with 102 / 102 tests in 782 ms.
+
+![Grid of 46 states at 1.32 s](2026-12-14-makisuo-bark-effect-ui-state-grid-grid-46-states.jpg)
+
+![Settings Privacy sheet, light, state 21 of 46](2026-12-14-makisuo-bark-effect-ui-state-grid-settings-privacy.jpg)
+
+![Effect UI Play grid, 102 tests in 782 ms](2026-12-14-makisuo-bark-effect-ui-state-grid-play-102-tests.jpg)

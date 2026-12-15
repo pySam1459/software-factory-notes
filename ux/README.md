@@ -4,6 +4,7 @@ Agent UI component references for designing agent frontends (for example the Typ
 
 ## Notes
 
+- [Bark shell state grid (@makisuo)](2026-12-14-makisuo-bark-effect-ui-state-grid.md): two short clips (from a video-model analysis) of the Bark browser shell rendered as a grid, 46 named states in 1.32 s and 102 Effect UI Play tests in 782 ms; "every app state" means a hand-listed catalogue, the timings are self-reported, most Play tests sit on the open PR 53 branch, and the speed gain is credited by the author to an in-memory storage layer.
 - [Agent ops dashboard (@howznguyen)](2026-11-29-howznguyen-agent-ops-dashboard.md): Knowns UI demo of a run board (agent tree, context treemap, budget, step log, needs-you pipeline, inbox and traces); all data is mock, the install path is a Pro shadcn-style registry, and the docs warn at 80% without proving a hard budget stop.
 - [Talmo architecture studio planner dashboard (@_code_and_chill)](2026-11-29-_code_and_chill-architecture-studio-planner.md): paid React template (store pitch $97.50, vendor pitch, mock sample data) with a timeline row per person, dependency lines and cascading reschedule, toast plus Undo, a capacity sidebar and a dark KPI card.
 - [Needs-you decision inbox (@kevinkern)](2026-11-08-kevinkern-needs-you-inbox.md): cross-project questions with reviewed options, consequences and a sending Undo window; hide trace noise, retain evidence, and keep merge/deploy approval separate.

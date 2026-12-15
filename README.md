@@ -160,6 +160,7 @@ Raw sources: [transcripts](poteto-advice/raw/transcripts/README.md), [X posts](p
 
 ### ux
 
+- [Bark shell state grid: 46 named UI states in 1.32 s (@makisuo)](ux/2026-12-14-makisuo-bark-effect-ui-state-grid.md)
 - [Agent ops dashboard (@howznguyen)](ux/2026-11-29-howznguyen-agent-ops-dashboard.md)
 - [Talmo architecture studio planner dashboard (@_code_and_chill)](ux/2026-11-29-_code_and_chill-architecture-studio-planner.md)
 - [Needs-you decision inbox (@kevinkern)](ux/2026-11-08-kevinkern-needs-you-inbox.md)
