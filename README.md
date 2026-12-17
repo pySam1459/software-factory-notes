@@ -119,6 +119,7 @@ Raw sources: [transcripts](poteto-advice/raw/transcripts/README.md), [X posts](p
 
 #### Verification, evals and review
 
+- [Seven layers for reviewing massive agent-generated PRs (@GoogleCloudTech)](reading-notes/2026-12-17-GoogleCloudTech-review-massive-agent-prs.md)
 - [E2E tests can be fast and reliable: Ramp's 3,500 tests in about five minutes (@GergelyOrosz)](reading-notes/2026-12-16-GergelyOrosz-ramp-e2e-fast-reliable.md)
 - [Auto-merge behind a merge-risk gate, running observe-only for now (@BHolmesDev)](reading-notes/2026-12-15-BHolmesDev-auto-merge-risk-gate.md)
 - [A candidate returned an employment offer converted to Lean (@tobi)](reading-notes/2026-12-10-tobi-lean-employment-offer.md)
