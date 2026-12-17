@@ -119,6 +119,7 @@ Raw sources: [transcripts](poteto-advice/raw/transcripts/README.md), [X posts](p
 
 #### Verification, evals and review
 
+- [A pair-agent monitor for long runs: gains on the vendor's own 12-hour benchmark (@antinuous_)](reading-notes/2026-12-16-antinuous_-monitor-long-horizon-pair-agent.md)
 - [Seven layers for reviewing massive agent-generated PRs (@GoogleCloudTech)](reading-notes/2026-12-17-GoogleCloudTech-review-massive-agent-prs.md)
 - [E2E tests can be fast and reliable: Ramp's 3,500 tests in about five minutes (@GergelyOrosz)](reading-notes/2026-12-16-GergelyOrosz-ramp-e2e-fast-reliable.md)
 - [Auto-merge behind a merge-risk gate, running observe-only for now (@BHolmesDev)](reading-notes/2026-12-15-BHolmesDev-auto-merge-risk-gate.md)
