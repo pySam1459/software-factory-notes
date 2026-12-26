@@ -134,6 +134,7 @@ Raw sources: [transcripts](poteto-advice/raw/transcripts/README.md), [X posts](p
 
 #### CI speed and cost
 
+- [FTLC, a fast C and C++ compiler with vendor-only speed claims (@Rysana)](reading-notes/2026-12-26-Rysana-ftlc-compiler.md)
 - [OpenClaw's CI cut, turned into a 46-technique agent playbook (@yonasbe)](reading-notes/2026-11-24-yonasbe-openclaw-ci-playbook.md)
 - [A prompt to get CI under two minutes (@pontusab)](reading-notes/2026-11-15-pontusab-ci-under-2-minutes.md)
 - [CI and sandbox costs (@CalvinGrunewald)](reading-notes/2026-11-07-CalvinGrunewald-ci-sandbox-costs.md)
