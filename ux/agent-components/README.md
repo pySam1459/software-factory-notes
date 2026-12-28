@@ -405,3 +405,19 @@ The Bark browser shell drawn as a grid of named UI states, light and dark, with 
 ![Settings Privacy sheet, light, state 21 of 46](2026-12-14-makisuo-bark-effect-ui-state-grid-settings-privacy.jpg)
 
 ![Effect UI Play grid, 102 tests in 782 ms](2026-12-14-makisuo-bark-effect-ui-state-grid-play-102-tests.jpg)
+
+## @volkanakielle (texture styles)
+
+- Handle: [@volkanakielle](https://x.com/volkanakielle)
+- Post: https://x.com/volkanakielle/status/2137616067833012285
+- Text: "texture really does most of the emotional work in design."
+- Note: [../2026-12-28-volkanakielle-texture-styles.md](../2026-12-28-volkanakielle-texture-styles.md)
+- Media: ten photo strips, each 191 by 1197 px, which join side by side into one poster of 1910 by 1197 px. Saved as the joined poster scaled to 1600 px wide, plus the left and right halves at full size. No faces or names.
+
+A poster of ten texture styles, one per column: Flat, Line art, Wireframe, Halftone, Grain, Pixel, Dither, ASCII, Contour and Cel shade. Each column shows the style on a sphere, its mood, suggested use and how it is made, and a five-step tone ramp from light to heavy.
+
+![All ten texture styles joined](2026-12-28-volkanakielle-texture-styles-overview.jpg)
+
+![Flat, Line art, Wireframe, Halftone and Grain](2026-12-28-volkanakielle-texture-styles-flat-to-grain.jpg)
+
+![Pixel, Dither, ASCII, Contour and Cel shade](2026-12-28-volkanakielle-texture-styles-pixel-to-cel-shade.jpg)
