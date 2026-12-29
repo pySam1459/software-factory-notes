@@ -421,3 +421,19 @@ A poster of ten texture styles, one per column: Flat, Line art, Wireframe, Halft
 ![Flat, Line art, Wireframe, Halftone and Grain](2026-12-28-volkanakielle-texture-styles-flat-to-grain.jpg)
 
 ![Pixel, Dither, ASCII, Contour and Cel shade](2026-12-28-volkanakielle-texture-styles-pixel-to-cel-shade.jpg)
+
+## @Sujay__Raj (UI redesign prompt)
+
+- Handle: [@Sujay__Raj](https://x.com/Sujay__Raj)
+- Post: https://x.com/Sujay__Raj/status/2137911182065639748
+- Quoted video: https://x.com/yasirahmadnoori/status/2137899655421956531
+- Note: [../2026-12-29-Sujay__Raj-ui-redesign-prompt.md](../2026-12-29-Sujay__Raj-ui-redesign-prompt.md)
+- Media: three 1546 px stills from the 10-second video by @yasirahmadnoori, at 0:00, 0:01 and about 0:09.8. Demo data. A small profile picture and a partial name were hidden in the last still. Nothing shows that the prompt produced this redesign.
+
+A project dashboard before and after a redesign, with spacing measurements overlaid on the original. The redesign adds a breadcrumb, groups workload into one strip and replaces the priority chart with a cycle capacity panel.
+
+![Original grey project dashboard](2026-12-29-Sujay__Raj-ui-redesign-prompt-before.jpg)
+
+![Original dashboard with pink spacing measurements](2026-12-29-Sujay__Raj-ui-redesign-prompt-spacing-audit.jpg)
+
+![Redesigned dashboard with workload strip and cycle capacity](2026-12-29-Sujay__Raj-ui-redesign-prompt-after.jpg)
