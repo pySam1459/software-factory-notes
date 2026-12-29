@@ -161,6 +161,7 @@ Raw sources: [transcripts](poteto-advice/raw/transcripts/README.md), [X posts](p
 
 #### UI resources
 
+- [Ten tools to make AI-generated UI less generic (@aymenpursue)](reading-notes/2026-12-29-aymenpursue-anti-slop-design-tools.md)
 - [Agents making 3D data maps: a nice idea, with the numbers left off (@dakdevs)](reading-notes/2026-12-27-dakdevs-3d-data-maps.md)
 - [thenowhereway UI sites](reading-notes/2026-10-31-thenowhereway-ui-sites.md)
 
