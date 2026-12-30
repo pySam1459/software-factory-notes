@@ -168,6 +168,8 @@ Raw sources: [transcripts](poteto-advice/raw/transcripts/README.md), [X posts](p
 
 ### ux
 
+- [Dense drone telemetry dashboard rendered as SVG (@JoshuaDavis)](ux/2026-12-29-JoshuaDavis-svg-telemetry-dashboard.md)
+- [Neutral status chips with progress icons and layered shadows (@tranmautritam)](ux/2026-12-29-tranmautritam-status-chips.md)
 - [Minimalist landing page with dark photographic and light sections (@1Aakib)](ux/2026-12-29-1Aakib-minimalist-landing-page.md)
 - [A UI audit and redesign prompt (@Sujay__Raj)](ux/2026-12-29-Sujay__Raj-ui-redesign-prompt.md)
 - [Ten texture styles for the same shape (@volkanakielle)](ux/2026-12-28-volkanakielle-texture-styles.md)

@@ -456,3 +456,38 @@ A landing page for Syntirx, an AI productivity platform. Dark sections reuse a f
 
 ![Closing call to action and dark footer with the Syntirx brand name in large letters](2026-12-29-1Aakib-minimalist-landing-page-footer.jpg)
 
+
+## @tranmautritam (status chips)
+
+- Handle: [@tranmautritam](https://x.com/tranmautritam)
+- Post: https://x.com/tranmautritam/status/2137876554999054456
+- Later post: https://x.com/tranmautritam/status/2138063281503994357
+- Text: "Okay, this is how I polish status chips. Steal it."
+- Note: [../2026-12-29-tranmautritam-status-chips.md](../2026-12-29-tranmautritam-status-chips.md)
+- Media: both images from the original post, scaled to 1600 px wide, plus one image from the later post, also scaled to 1600 px wide. No faces or names.
+
+Neutral status chips use one shared container and a circular icon that fills as work progresses. The second image gives the design settings. The third shows the author's later coloured version.
+
+![Five neutral status chips from Todo to Done with progressively filled circular icons](2026-12-29-tranmautritam-status-chips-neutral.jpg)
+
+![Design tool panels showing corner radius, fill and four shadow settings](2026-12-29-tranmautritam-status-chips-settings.jpg)
+
+![Later coloured version of the same five statuses with pale tinted backgrounds](2026-12-29-tranmautritam-status-chips-coloured.jpg)
+
+## @JoshuaDavis (SVG telemetry dashboard)
+
+- Handle: [@JoshuaDavis](https://x.com/JoshuaDavis)
+- Post: https://x.com/JoshuaDavis/status/2137747710107378039
+- Text: "testing the processing + HYPE animation sequence as a 100% SVG render every frame. so good."
+- Note: [../2026-12-29-JoshuaDavis-svg-telemetry-dashboard.md](../2026-12-29-JoshuaDavis-svg-telemetry-dashboard.md)
+- Media: both images, cropped from the editor to the dashboard and scaled to 1600 px wide, plus two close views of the dark version. Illustrative data. No faces or names remain.
+
+A generated drone telemetry dashboard in dark colour and in black on white. Thin dividers separate panels around a central contour map, and orange-red marks warnings in the dark version.
+
+![Dark drone telemetry dashboard with thin panel dividers, cyan charts and orange-red warnings](2026-12-29-JoshuaDavis-svg-telemetry-dashboard-dark.jpg)
+
+![The same drone telemetry dashboard drawn in black on white, with hatching in place of coloured fills](2026-12-29-JoshuaDavis-svg-telemetry-dashboard-monochrome.jpg)
+
+![Close view of a wireframe drone with labels attached to individual parts and one motor marked in orange-red](2026-12-29-JoshuaDavis-svg-telemetry-dashboard-dark-drone-detail.jpg)
+
+![Fleet status list with battery rings and written status labels beside a histogram and a trace log](2026-12-29-JoshuaDavis-svg-telemetry-dashboard-dark-status-detail.jpg)
