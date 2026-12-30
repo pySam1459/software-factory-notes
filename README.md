@@ -14,6 +14,7 @@ The notes collect @poteto's advice, guides for making a codebase safe for agents
 | [ux/](ux/README.md) | Agent UI references, with stills in `ux/agent-components/`. |
 | [formal-verification/](formal-verification/README.md) | Proving code correct rather than only testing it. |
 | [agent-design/](agent-design/README.md) | Sam's own bot and orchestration design research. |
+| [prompts/](prompts/README.md) | Reusable prompts worth stealing for the Copilot factory, with caveats and how to use each one. |
 | [archive/](archive/README.md) | Off-topic or time-bound notes, kept with the reason they were archived. |
 | [templates/](templates/note.md) | The note template. |
 
@@ -197,6 +198,10 @@ Raw sources: [transcripts](poteto-advice/raw/transcripts/README.md), [X posts](p
 
 - [Decision models (researched 27 Oct 2026)](agent-design/decision-models.md)
 - [Cursor Agent SDK vs GitHub Copilot SDK (researched 26 Oct 2026)](agent-design/cursor-agent-sdk.md)
+
+### prompts
+
+- [A prompt to hunt for large performance wins with measured fixes (@theo)](prompts/2026-12-24-theo-performance-win-hunt.md)
 
 ### archive
 
