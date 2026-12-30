@@ -161,12 +161,14 @@ Raw sources: [transcripts](poteto-advice/raw/transcripts/README.md), [X posts](p
 
 #### UI resources
 
+- [Hugeicons compares its sidebar icons with Lucide, Phosphor and Tabler (@huge_icons)](reading-notes/2026-12-29-huge_icons-sidebar-icon-comparison.md)
 - [Ten tools to make AI-generated UI less generic (@aymenpursue)](reading-notes/2026-12-29-aymenpursue-anti-slop-design-tools.md)
 - [Agents making 3D data maps: a nice idea, with the numbers left off (@dakdevs)](reading-notes/2026-12-27-dakdevs-3d-data-maps.md)
 - [thenowhereway UI sites](reading-notes/2026-10-31-thenowhereway-ui-sites.md)
 
 ### ux
 
+- [Minimalist landing page with dark photographic and light sections (@1Aakib)](ux/2026-12-29-1Aakib-minimalist-landing-page.md)
 - [A UI audit and redesign prompt (@Sujay__Raj)](ux/2026-12-29-Sujay__Raj-ui-redesign-prompt.md)
 - [Ten texture styles for the same shape (@volkanakielle)](ux/2026-12-28-volkanakielle-texture-styles.md)
 - [Bark shell state grid: 46 named UI states in 1.32 s (@makisuo)](ux/2026-12-14-makisuo-bark-effect-ui-state-grid.md)

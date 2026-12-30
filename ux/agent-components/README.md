@@ -437,3 +437,22 @@ A project dashboard before and after a redesign, with spacing measurements overl
 ![Original dashboard with pink spacing measurements](2026-12-29-Sujay__Raj-ui-redesign-prompt-spacing-audit.jpg)
 
 ![Redesigned dashboard with workload strip and cycle capacity](2026-12-29-Sujay__Raj-ui-redesign-prompt-after.jpg)
+
+## @1Aakib (minimalist landing page)
+
+- Handle: [@1Aakib](https://x.com/1Aakib)
+- Post: https://x.com/1Aakib/status/2137838467786940456
+- Text: "it's crazy how minimalism done right makes a startup feel like a $50M brand."
+- Note: [../2026-12-29-1Aakib-minimalist-landing-page.md](../2026-12-29-1Aakib-minimalist-landing-page.md)
+- Media: four of the five images, scaled to 1600 px wide. The first is cropped to remove email addresses, and the fourth to remove a testimonial with faces and a name. No faces or names remain.
+
+A landing page for Syntirx, an AI productivity platform. Dark sections reuse a forest photograph, while light sections use thin lines, faint grids and a few accents of colour.
+
+![Dark landing page hero over a misty forest, with two buttons, a row of muted logos and three benefits](2026-12-29-1Aakib-minimalist-landing-page-hero.jpg)
+
+![Light section with a four-step checklist beside a code panel, and an integration diagram below](2026-12-29-1Aakib-minimalist-landing-page-steps-integrations.jpg)
+
+![Light pricing section with three plans separated by thin lines and one bright green graphic](2026-12-29-1Aakib-minimalist-landing-page-pricing.jpg)
+
+![Closing call to action and dark footer with the Syntirx brand name in large letters](2026-12-29-1Aakib-minimalist-landing-page-footer.jpg)
+
