@@ -169,6 +169,7 @@ Raw sources: [transcripts](poteto-advice/raw/transcripts/README.md), [X posts](p
 
 ### ux
 
+- [Nested subagent panel with curved guide lines (@thdxr)](ux/2027-01-02-thdxr-nested-subagents.md)
 - [Dense drone telemetry dashboard rendered as SVG (@JoshuaDavis)](ux/2026-12-29-JoshuaDavis-svg-telemetry-dashboard.md)
 - [Neutral status chips with progress icons and layered shadows (@tranmautritam)](ux/2026-12-29-tranmautritam-status-chips.md)
 - [Minimalist landing page with dark photographic and light sections (@1Aakib)](ux/2026-12-29-1Aakib-minimalist-landing-page.md)

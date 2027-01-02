@@ -491,3 +491,19 @@ A generated drone telemetry dashboard in dark colour and in black on white. Thin
 ![Close view of a wireframe drone with labels attached to individual parts and one motor marked in orange-red](2026-12-29-JoshuaDavis-svg-telemetry-dashboard-dark-drone-detail.jpg)
 
 ![Fleet status list with battery rings and written status labels beside a histogram and a trace log](2026-12-29-JoshuaDavis-svg-telemetry-dashboard-dark-status-detail.jpg)
+
+## @thdxr (nested subagents)
+
+- Handle: [@thdxr](https://x.com/thdxr)
+- Post: https://x.com/thdxr/status/2139166286458630302
+- Text: "new nested subagent ui is cute"
+- Note: [../2027-01-02-thdxr-nested-subagents.md](../2027-01-02-thdxr-nested-subagents.md)
+- Media: the original image from the post at 1480 px wide, plus two close crops. No faces or names.
+
+A dark OpenCode activity panel lists running subagents under the agent that started them, joined by thin curved lines, with elapsed times on the right. A small button below shows the number of subagents.
+
+![OpenCode activity panel showing four subagents, with two nested under a dimmed parent, above a count button](2027-01-02-thdxr-nested-subagents-overview.png)
+
+![Three rows showing a dimmed parent and two indented children joined by a thin curved line, with times aligned on the right](2027-01-02-thdxr-nested-subagents-branches.png)
+
+![Close view of the button with a dotted grid icon and the text 4 subagents](2027-01-02-thdxr-nested-subagents-count.png)
